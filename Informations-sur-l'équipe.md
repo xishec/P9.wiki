@@ -1,5 +1,5 @@
 # Nom de l'équipe
-Le nom officiel de l'équipe est _P9_
+Le nom officiel de l'équipe est _P9_.
 
 # Membres
 * Kevin Ciliento

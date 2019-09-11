@@ -1,9 +1,7 @@
-# Informations sur l'équipe
-
-## Nom de l'équipe
+# Nom de l'équipe
 Le nom officiel de l'équipe est _P9_.
 
-## Membres
+# Membres
 * Kevin Ciliento
 * Hakim Payman
 * Louis Popovic
@@ -11,4 +9,4 @@ Le nom officiel de l'équipe est _P9_.
 * Noboru Yoshida (noboruyoshida1997@gmail.com)
 * Roman Zhornytskiy
 
-## Cibles communs
+# Cibles communs

@@ -5,7 +5,7 @@ Le nom officiel de l'équipe est _P9_.
 * Kevin Ciliento
 * Hakim Payman
 * Louis Popovic
-* Xi Chen Shen
+* Xi Chen Shen (xishec@gmail.com)
 * Noboru Yoshida (noboruyoshida1997@gmail.com)
 * Roman Zhornytskiy
 

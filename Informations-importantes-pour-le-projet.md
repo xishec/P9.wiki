@@ -9,12 +9,12 @@ Les commits doivent être nommés selon la forme suivante:
 
 Par exemple, si Justin Trudeau corrige un bogue sur l'affichage d'un rectangle: 
 ```
-JT: B Fix rectangle display issue on artboard
+JT : B Fix rectangle display issue on artboard
 ```
 
 Si Justin Trudeau et Donald Trump ont travaillé sur une nouvelle fonctionnalité qui permet de déterminer l'algorithme qu'utilise Google:
 ```
-JT & DT: D Find algorithm used by Google to save people
+JT & DT : D Find algorithm used by Google to save people
 ```
 
 

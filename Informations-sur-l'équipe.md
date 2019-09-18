@@ -2,11 +2,11 @@
 Le nom officiel de l'équipe est _P9_.
 
 # Membres
-* Kevin Ciliento
-* Hakim Payman
-* Louis Popovic
+* Kevin Ciliento (kevin.ciliento@polymtl.ca)
+* Hakim Payman (hakimpayman@gmail.com)
+* Louis Popovic (louispop@gmail.com)
 * Xi Chen Shen (xishec@gmail.com)
 * Noboru Yoshida (noboruyoshida1997@gmail.com)
-* Roman Zhornytskiy
+* Roman Zhornytskiy (romazho123@gmail.com)
 
 # Cibles communs

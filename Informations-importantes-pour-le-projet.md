@@ -27,7 +27,9 @@ git push -u origin [BRANCH]
 git push --set-upstream origin [BRANCH]
 ```
 
-Par la suite, dirigez-vous sur le repo P9 sur Github (https://github.com/xishec/P9). Cliquez ensuite sur le message vous indiquant la possibilité de créer un Pull Request. Sur la page de création du Pull Request, nommez votre PR en suivant la convention de nommage des branches Git (expliquée à la section précédente). Complétez la description du commit, mettez les tags correspondants et assignez les membres de l'équipe comme reviewers pour la revue du code.
+Par la suite, dirigez-vous sur le repo P9 sur Github (https://github.com/xishec/P9). Cliquez ensuite sur le message vous indiquant la possibilité de créer un Pull Request. Sur la page de création du Pull Request, nommez votre PR en suivant la convention de nommage des branches Git (expliquée à la section précédente, mais sans vos initiales et le type de commit). Complétez la description du commit, mettez les tags correspondants et assignez les membres de l'équipe comme reviewers pour la revue du code.
+
+**[Feat/Fix] [Nom du Pull Request]**
 
 
 # Time-Tracking

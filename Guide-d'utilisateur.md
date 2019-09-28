@@ -8,5 +8,3 @@ L’outil crayon : Utilisé en effectuant un glisser et déposer sur la surface 
 L’outil pinceau : Utilisé en effectuant un glisser et déposer sur la surface de dessin. Le panneau d’attributs affiche : ses options de couleur, d’épaisseur de trait et de texture. Aussi accessible grâce au raccourcis clavier W.
 L’outil rectangle : Utilisé en effectuant un glisser et déposer sur la surface de dessin. Le panneau d’attributs affiche : ses options de couleur, d’épaisseur de contour et de type de tracé (contour, plein et plein avec contour). Aussi accessible grâce au raccourcis clavier 1.
 L’applicateur de couleur : Utilisé en cliquant sur une forme dessinée sur la surface de dessin. Le panneau d’attributs affiche : ses options de couleur. Aussi accessible grâce au raccourcis clavier R.
-
-Hello

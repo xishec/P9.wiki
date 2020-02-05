@@ -7,6 +7,6 @@ Le nom officiel de l'équipe est _P9_.
 * Louis Popovic (louispop@gmail.com)
 * Xi Chen Shen (xishec@gmail.com)
 * Noboru Yoshida (noboruyoshida1997@gmail.com)
-* Roman Zhornytskiy (romazho123@gmail.com)
+* Roman Zhornytskiy (roman.zhornytskiy@polymtl.ca)
 
 # Cibles communs
